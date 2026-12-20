@@ -1,24 +1,23 @@
 class Hello
 {
 
-    public static void main(String a[])
+    public static void main(String args[])
     
     {
-        int num1 = 3;
-        int num2 = 5;
-        int result = num1 +num2;
-        System.out.println(result);
-        System.out.println(8 + 7);
-        int num=9;
-        byte by=127;
-        short sh=558;
-        long l=5854l;
 
-        float f=5.8f;
-        double d= 5.8;
+        // literals
+        char c = 'b';
+        c++;
+        // System.out.println(c);
+        // System.out.println(8 + 7);
+        // byte b=127;
+        // System.out.println(b);
+        // int a = b;
+        // System.out.println(a);
+        int a = 257;
+        byte k = (byte)a;
+        System.out.println(k);
 
-        char c='k';
-        boolean b=true;
-        String s ="hello";
+        
     }
 }
