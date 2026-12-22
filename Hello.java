@@ -4,19 +4,16 @@ class Hello
     public static void main(String args[])
     
     {
+      int x=88;
+      int y=17;
+      int z=9;
 
-        // literals
-        char c = 'b';
-        c++;
-        // System.out.println(c);
-        // System.out.println(8 + 7);
-        // byte b=127;
-        // System.out.println(b);
-        // int a = b;
-        // System.out.println(a);
-        int a = 257;
-        byte k = (byte)a;
-        System.out.println(k);
+      if(x>y && x>z)
+        System.out.println("x is greater:" +x);
+      else if (y>z)
+        System.out.println("y is greater:" +y);
+      else
+        System.out.println("z is greater:" +z);  
 
         
     }
