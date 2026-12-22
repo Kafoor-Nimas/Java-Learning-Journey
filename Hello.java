@@ -4,16 +4,11 @@ class Hello
     public static void main(String args[])
     
     {
-      int x=88;
-      int y=17;
-      int z=9;
+      int n=5;
+      int result = 0;
 
-      if(x>y && x>z)
-        System.out.println("x is greater:" +x);
-      else if (y>z)
-        System.out.println("y is greater:" +y);
-      else
-        System.out.println("z is greater:" +z);  
+      result = n%2 == 0 ? 10 : 20;
+      System.out.println(result);
 
         
     }
