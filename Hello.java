@@ -1,25 +1,35 @@
-class Calculator
+class Computer
 {
+  public void playMusic()
+  {
+    System.out.println("Playing music");
 
-  int a;
-  public int add(int n1, int n2){
-    int r = n1 + n2;
-    return r;
+  }
+
+  public String getMePen(int cost)
+  {
+    if(cost > 10)
+    {
+      return "I will give you a pen";
+    }
+    else
+    {
+      return "I will not give you a pen";
+  }
 }
 }
+
 public class Hello
 {
 
     public static void main(String args[])
     
     { 
-      int num1 = 5;
-      int num2 = 10;
 
-      Calculator calc = new Calculator();
-
-      int result = calc.add(num1,num2);
-      System.out.println("Result: " + result);
+      Computer obj = new Computer();
+      obj.playMusic();
+      String str = obj.getMePen(15);
+      System.out.println(str);
 
       }
 
