@@ -1,4 +1,28 @@
+ class Human 
+{
+  private int age;
+  private String name ;
 
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+  
+
+
+}
 
 public class Hello
 {
@@ -6,15 +30,11 @@ public class Hello
     public static void main(String args[])
     
     { 
-       int nums[] = new int[4];
-       nums[0] = 10;
-       nums[1] = 20;  
-       nums[2] = 30;  
-       nums[3] = 40;  
-
-       for(int n: nums){
-         System.out.println(n);
-       }
+      Human obj = new Human();
+      obj.setAge(24);
+      obj.setName("Nimas");
+      
+      System.out.println(obj.getName() + " : " + obj.getAge());
 
       }
 
