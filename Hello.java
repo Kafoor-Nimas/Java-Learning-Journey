@@ -1,30 +1,3 @@
-class Mobile {
-    String brand;
-    int price;
-    static String name;
-
-    static {
-        name="Phone";
-        System.out.println("in static block");
-    }
-
-    public Mobile(){
-        brand = "samsung";
-        price = 300;
-        System.out.println("in constructor");
-
-    }
-
-    public void show(){
-        System.out.println(brand + " : " + price + " : " + name);
-    }
-
-    public static void show1(Mobile obj){
-        System.out.println("in static method");
-        System.out.println(obj.brand + " : " + obj.price + " : " + name);
-
-    }
-}
 public class Hello
 {
 
@@ -32,15 +5,13 @@ public class Hello
     
     {
 
-      Mobile obj1 = new Mobile();
-      Mobile obj2 = new Mobile();
-        System.out.println(obj1.brand + " : " + obj1.price + " : " + Mobile.name  );
-      obj1.brand = "Apple";
-      obj1.price = 1500;
-      Mobile.name = "SmartPhone";
+     AdvCalc obj = new AdvCalc();
+     int r1 = obj.add(4, 5);
+     int r2 = obj.sub(7, 3);
+     int r3 = obj.multi(5, 3);
+     int r4 = obj.div(15, 4);
 
-      obj1.show();
-      Mobile.show1(obj1);
+     System.out.println(r1 + " " + r2 + " " + r3 + " " + r4);
 
       }
 
