@@ -1,57 +1,32 @@
- class Human 
-{
-  private int age;
-  private String name ;
+class Mobile {
+    String brand;
+    int price;
+    static String name;
 
-  
-  public Human(){  //default constructor
-    age = 12;
-    name = "Navin";
-  }
-
-
-  public Human(int age,String name){  //Parameterized constructor
-        this.age=age;
-        this.name=name;
-  }
-
-    public int getAge() {
-        return age;
+    public void show(){
+        System.out.println(brand + " : " + price + " : " + name);
     }
 
-    public void setAge(int age) {
-        this.age = age;
+    public static void show1(Mobile obj){
+        System.out.println("in static method");
+        System.out.println(obj.brand + " : " + obj.price + " : " + name);
+
     }
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-  
-
-
 }
-
 public class Hello
 {
 
     public static void main(String args[])
     
-    { 
-      Human obj = new Human();
-      Human obj2 = new Human(2,"Shaz");
-      System.out.println(obj.getName() + " : " + obj.getAge());
-      System.out.println(obj2.getName() + " : " + obj2.getAge());
-      obj.setAge(24);
-      obj.setName("Nimas");
+    {
 
-      System.out.println(obj.getName() + " : " + obj.getAge());
+      Mobile obj1 = new Mobile();
+      obj1.brand = "Apple";
+      obj1.price = 1500;
+      Mobile.name = "SmartPhone";
 
-      
+      obj1.show();
+      Mobile.show1(obj1);
 
       }
 
