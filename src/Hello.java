@@ -1,15 +1,18 @@
-import tools.*;
-
+import other.*;
 public class Hello
 {
 
     public static void main(String args[])
     
     {
-      Calc obj = new Calc();
+      A obj = new A();
+      System.out.println(obj.marks);
 
+      B obj1 = new B();
+      System.out.println(obj1.marks);
 
       }
 
         
 }
+// 6.54

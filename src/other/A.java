@@ -1,5 +1,5 @@
 package other;
 
 public class A{
-    int marks=6;
+   public int marks=6;
 }
