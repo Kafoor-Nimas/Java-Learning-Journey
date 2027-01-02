@@ -1,38 +1,27 @@
 
-abstract class Car
+abstract class A
 {
-  public abstract void drive();
-  public abstract void fly();
-
-  public void playMusic()
-  {
-    System.out.println("play music");
-  }
+  public abstract void show();
 }
 
-class WagonR extends Car
-{
-  public void drive(){
-    System.out.println("Driving...");
-  }
-  public void fly(){
-    System.out.println("Flying...");
-  }
-}
+
 public class Hello
 {
 
     public static void main(String args[])
     
     {
-     
-      Car obj = new WagonR();
-      obj.drive();
-      obj.fly();
-      obj.playMusic();
+     A obj = new A(){
 
+      public void show()
+      {
+        System.out.println("in  new Show");
+      }
+     };
+
+     obj.show();
       }
 
-        
+      
 }
-// 7.45
+// 8.10
